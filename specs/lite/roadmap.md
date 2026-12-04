@@ -146,3 +146,10 @@ Notes: `research/roadmap-skill.md`.
 Reinstalling Codex reused a frozen git marketplace snapshot (stuck at 0.3.0), so `doctor`'s
 "reinstall with `--only codex`" fix never worked. Codex now re-registers the marketplace on
 every install; Claude re-registers when the registered source differs from the current one.
+
+## 025 Grok Build support
+
+Support xAI's Grok Build (`grok` CLI). It reads Claude-format plugin manifests, skills, and
+Stop hooks almost verbatim, so the work is mostly a `grok` installer target (marketplace add +
+install with trust + enable, `~/.grok/plugins` fallback), a live check of the loop's Stop
+hook, and docs/CI. Notes: `research/grok-build.md`.
